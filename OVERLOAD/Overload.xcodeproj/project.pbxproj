@@ -1,0 +1,737 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0F304C35ED845C59920BB133 /* OverloadKit in Frameworks */ = {isa = PBXBuildFile; productRef = 45C54542E29393F2301C575B /* OverloadKit */; };
+		708934FC010DED36D53C773F /* OverloadKit in Frameworks */ = {isa = PBXBuildFile; productRef = DBBC7336E4A7CC611605D836 /* OverloadKit */; };
+		98E50203BAC352211D59E63C /* OverloadKit in Frameworks */ = {isa = PBXBuildFile; productRef = 71A515F43E296FC1CA2AB2EF /* OverloadKit */; };
+		DD83627909754A482E466DDC /* OverloadWidgets.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 52912E5977643C3CC521721B /* OverloadWidgets.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		103883B004783090CB27519B /* OverloadWatch.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = 4B6202D3B934B13F94AA4D37 /* OverloadWatch.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		B3F5442CF85D0A2E06266A84 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 46F86FAA6BBF9AC94A7E4595 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 05124AB51EFF733311EF2860;
+			remoteInfo = OverloadWidgets;
+		};
+		4EF55BB39F25897B80ED6423 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 46F86FAA6BBF9AC94A7E4595 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E7E30EF283D13EED905A7C2C;
+			remoteInfo = OverloadWatch;
+		};
+		53F511E3872C09ACE96AEB40 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 46F86FAA6BBF9AC94A7E4595 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 452B37446DD83EACA46410AD;
+			remoteInfo = Overload;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		006615D66DDB50C35B026772 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				DD83627909754A482E466DDC /* OverloadWidgets.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7B2461AEC77E56C8B1A39C51 /* Embed Watch Content */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
+			dstSubfolderSpec = 16;
+			files = (
+				103883B004783090CB27519B /* OverloadWatch.app in Embed Watch Content */,
+			);
+			name = "Embed Watch Content";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		CA250360973DF7C78B46717B /* Overload.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Overload.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		52912E5977643C3CC521721B /* OverloadWidgets.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = OverloadWidgets.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		4B6202D3B934B13F94AA4D37 /* OverloadWatch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = OverloadWatch.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		02538A57B63F4EECC9A0A0C0 /* OverloadTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = OverloadTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		D694D4F5E860D73B4AB14C06 /* Overload-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "Overload-Info.plist"; sourceTree = "<group>"; };
+		602C80C3ECA7A74CCED76F08 /* Overload.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Overload.entitlements; sourceTree = "<group>"; };
+		4846C7076ED0EBDFA7C00557 /* OverloadWidgets-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "OverloadWidgets-Info.plist"; sourceTree = "<group>"; };
+		332FA4744B32501507E2D53B /* OverloadWidgets.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = OverloadWidgets.entitlements; sourceTree = "<group>"; };
+		2E7CC86AC271343CB1D6A1F5 /* OverloadWatch-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "OverloadWatch-Info.plist"; sourceTree = "<group>"; };
+		4CECFBE546E1BF0948F903BA /* OverloadWatch.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = OverloadWatch.entitlements; sourceTree = "<group>"; };
+		4C974338B440C5139B77350A /* OverloadKit */ = {isa = PBXFileReference; lastKnownFileType = wrapper; name = OverloadKit; path = Packages/OverloadKit; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		7B18BB68A123278E5D8626D1 /* Overload */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Overload;
+			sourceTree = "<group>";
+		};
+		B44CC8FF054A7894A66292DC /* OverloadWidgets */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = OverloadWidgets;
+			sourceTree = "<group>";
+		};
+		1CDCF0682C4DABFEEBA359E1 /* OverloadWatch */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = OverloadWatch;
+			sourceTree = "<group>";
+		};
+		74A0707B544802EEB682B8CC /* OverloadTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = OverloadTests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		849A489441DF209785EC37AB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0F304C35ED845C59920BB133 /* OverloadKit in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		30EAA9DE0DA3FB9781A9E1F4 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				708934FC010DED36D53C773F /* OverloadKit in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		0E42B278474AF378B0B050C8 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				98E50203BAC352211D59E63C /* OverloadKit in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		304683D4C7F1EEC61F33290E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		71DC27D9F8E3B109C877BFC4 = {
+			isa = PBXGroup;
+			children = (
+				7B18BB68A123278E5D8626D1 /* Overload */,
+				B44CC8FF054A7894A66292DC /* OverloadWidgets */,
+				1CDCF0682C4DABFEEBA359E1 /* OverloadWatch */,
+				74A0707B544802EEB682B8CC /* OverloadTests */,
+				89B104369EBC5E85E7E43C6B /* Config */,
+				4C974338B440C5139B77350A /* OverloadKit */,
+				113236722DEE1DC96F378B9D /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		113236722DEE1DC96F378B9D /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				CA250360973DF7C78B46717B /* Overload.app */,
+				52912E5977643C3CC521721B /* OverloadWidgets.appex */,
+				4B6202D3B934B13F94AA4D37 /* OverloadWatch.app */,
+				02538A57B63F4EECC9A0A0C0 /* OverloadTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		89B104369EBC5E85E7E43C6B /* Config */ = {
+			isa = PBXGroup;
+			children = (
+				D694D4F5E860D73B4AB14C06 /* Overload-Info.plist */,
+				602C80C3ECA7A74CCED76F08 /* Overload.entitlements */,
+				4846C7076ED0EBDFA7C00557 /* OverloadWidgets-Info.plist */,
+				332FA4744B32501507E2D53B /* OverloadWidgets.entitlements */,
+				2E7CC86AC271343CB1D6A1F5 /* OverloadWatch-Info.plist */,
+				4CECFBE546E1BF0948F903BA /* OverloadWatch.entitlements */,
+			);
+			path = Config;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		452B37446DD83EACA46410AD /* Overload */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 508EA26C93D0DE472A235F46 /* Build configuration list for PBXNativeTarget "Overload" */;
+			buildPhases = (
+				4F05E824CE9CEE8B1F9FE35B /* Sources */,
+				849A489441DF209785EC37AB /* Frameworks */,
+				37AFE0774EEF4E8ACC222E3F /* Resources */,
+				006615D66DDB50C35B026772 /* Embed Foundation Extensions */,
+				7B2461AEC77E56C8B1A39C51 /* Embed Watch Content */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				45C902724C965743E206AAA1 /* PBXTargetDependency */,
+				DF9B0E967445328C90B4E440 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				7B18BB68A123278E5D8626D1 /* Overload */,
+			);
+			name = Overload;
+			packageProductDependencies = (
+				45C54542E29393F2301C575B /* OverloadKit */,
+			);
+			productName = Overload;
+			productReference = CA250360973DF7C78B46717B /* Overload.app */;
+			productType = "com.apple.product-type.application";
+		};
+		05124AB51EFF733311EF2860 /* OverloadWidgets */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7970A3A971F2367C1C54B77B /* Build configuration list for PBXNativeTarget "OverloadWidgets" */;
+			buildPhases = (
+				3DAF8CD93E7C5C29BF03B8A8 /* Sources */,
+				30EAA9DE0DA3FB9781A9E1F4 /* Frameworks */,
+				9C5E87682DF0C59623855B7E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				B44CC8FF054A7894A66292DC /* OverloadWidgets */,
+			);
+			name = OverloadWidgets;
+			packageProductDependencies = (
+				DBBC7336E4A7CC611605D836 /* OverloadKit */,
+			);
+			productName = OverloadWidgets;
+			productReference = 52912E5977643C3CC521721B /* OverloadWidgets.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		E7E30EF283D13EED905A7C2C /* OverloadWatch */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A72DCC5932ED7FB987F6C6E1 /* Build configuration list for PBXNativeTarget "OverloadWatch" */;
+			buildPhases = (
+				7249685A9D6B16EF1D6A5153 /* Sources */,
+				0E42B278474AF378B0B050C8 /* Frameworks */,
+				42B0F4DF2CFF545D363F61A2 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				1CDCF0682C4DABFEEBA359E1 /* OverloadWatch */,
+			);
+			name = OverloadWatch;
+			packageProductDependencies = (
+				71A515F43E296FC1CA2AB2EF /* OverloadKit */,
+			);
+			productName = OverloadWatch;
+			productReference = 4B6202D3B934B13F94AA4D37 /* OverloadWatch.app */;
+			productType = "com.apple.product-type.application";
+		};
+		68CA362ABEC6A56A13AA42F8 /* OverloadTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F923B469BE48CBBC6E34B942 /* Build configuration list for PBXNativeTarget "OverloadTests" */;
+			buildPhases = (
+				80EDF8289625078F6F21E448 /* Sources */,
+				304683D4C7F1EEC61F33290E /* Frameworks */,
+				DA4D98D78ACC562461E38969 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				C6F54CD3B3536366FC24E0ED /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				74A0707B544802EEB682B8CC /* OverloadTests */,
+			);
+			name = OverloadTests;
+			packageProductDependencies = (
+			);
+			productName = OverloadTests;
+			productReference = 02538A57B63F4EECC9A0A0C0 /* OverloadTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		46F86FAA6BBF9AC94A7E4595 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					452B37446DD83EACA46410AD = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					05124AB51EFF733311EF2860 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					E7E30EF283D13EED905A7C2C = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					68CA362ABEC6A56A13AA42F8 = {
+						CreatedOnToolsVersion = 16.0;
+						TestTargetID = 452B37446DD83EACA46410AD;
+					};
+				};
+			};
+			buildConfigurationList = 32D42B6A09FA42C6EFFC8E0F /* Build configuration list for PBXProject "Overload" */;
+			developmentRegion = es;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				es,
+				en,
+				Base,
+			);
+			mainGroup = 71DC27D9F8E3B109C877BFC4;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				00399ED3B3FA2FCA129B1CCE /* XCLocalSwiftPackageReference "Packages/OverloadKit" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 113236722DEE1DC96F378B9D /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				452B37446DD83EACA46410AD /* Overload */,
+				05124AB51EFF733311EF2860 /* OverloadWidgets */,
+				E7E30EF283D13EED905A7C2C /* OverloadWatch */,
+				68CA362ABEC6A56A13AA42F8 /* OverloadTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		37AFE0774EEF4E8ACC222E3F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9C5E87682DF0C59623855B7E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		42B0F4DF2CFF545D363F61A2 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DA4D98D78ACC562461E38969 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		4F05E824CE9CEE8B1F9FE35B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3DAF8CD93E7C5C29BF03B8A8 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7249685A9D6B16EF1D6A5153 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		80EDF8289625078F6F21E448 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		45C902724C965743E206AAA1 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 05124AB51EFF733311EF2860 /* OverloadWidgets */;
+			targetProxy = B3F5442CF85D0A2E06266A84 /* PBXContainerItemProxy */;
+		};
+		DF9B0E967445328C90B4E440 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = E7E30EF283D13EED905A7C2C /* OverloadWatch */;
+			targetProxy = 4EF55BB39F25897B80ED6423 /* PBXContainerItemProxy */;
+		};
+		C6F54CD3B3536366FC24E0ED /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 452B37446DD83EACA46410AD /* Overload */;
+			targetProxy = 53F511E3872C09ACE96AEB40 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		08D1B0DDBC8F69240C81E990 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		320644C4979C1B7DC9632144 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 5.0;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		EB749951468F6E3EB36CA785 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Config/Overload.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Config/Overload-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = OVERLOAD;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.healthcare-fitness";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.overload.ios;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		292B9254AB33FA36ACC0D576 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Config/Overload.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Config/Overload-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = OVERLOAD;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.healthcare-fitness";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.overload.ios;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		8507EE1003F0A697770DB792 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Config/OverloadWidgets.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Config/OverloadWidgets-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = OVERLOAD;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.overload.ios.widgets;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		0962B2E2A7BC1B7C8AB473A0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Config/OverloadWidgets.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Config/OverloadWidgets-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = OVERLOAD;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.overload.ios.widgets;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		90B0DFA462431208515F3FEC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Config/OverloadWatch.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Config/OverloadWatch-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = OVERLOAD;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = app.overload.ios;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.overload.ios.watchkitapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "watchos watchsimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Debug;
+		};
+		D5CD61466484C965EF9F289F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Config/OverloadWatch.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Config/OverloadWatch-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = OVERLOAD;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = app.overload.ios;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.overload.ios.watchkitapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "watchos watchsimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Release;
+		};
+		421946734B14FC99D604DFF3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.overload.ios.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Overload.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Overload";
+			};
+			name = Debug;
+		};
+		9542FC20D058772D9436CA21 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.overload.ios.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Overload.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Overload";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		32D42B6A09FA42C6EFFC8E0F /* Build configuration list for PBXProject "Overload" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				08D1B0DDBC8F69240C81E990 /* Debug */,
+				320644C4979C1B7DC9632144 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		508EA26C93D0DE472A235F46 /* Build configuration list for PBXNativeTarget "Overload" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EB749951468F6E3EB36CA785 /* Debug */,
+				292B9254AB33FA36ACC0D576 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		7970A3A971F2367C1C54B77B /* Build configuration list for PBXNativeTarget "OverloadWidgets" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8507EE1003F0A697770DB792 /* Debug */,
+				0962B2E2A7BC1B7C8AB473A0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A72DCC5932ED7FB987F6C6E1 /* Build configuration list for PBXNativeTarget "OverloadWatch" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				90B0DFA462431208515F3FEC /* Debug */,
+				D5CD61466484C965EF9F289F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F923B469BE48CBBC6E34B942 /* Build configuration list for PBXNativeTarget "OverloadTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				421946734B14FC99D604DFF3 /* Debug */,
+				9542FC20D058772D9436CA21 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		00399ED3B3FA2FCA129B1CCE /* XCLocalSwiftPackageReference "Packages/OverloadKit" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/OverloadKit;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		45C54542E29393F2301C575B /* OverloadKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = OverloadKit;
+		};
+		DBBC7336E4A7CC611605D836 /* OverloadKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = OverloadKit;
+		};
+		71A515F43E296FC1CA2AB2EF /* OverloadKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = OverloadKit;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 46F86FAA6BBF9AC94A7E4595 /* Project object */;
+}

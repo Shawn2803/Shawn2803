@@ -20,3 +20,25 @@ jobs:
           python3 "$GITHUB_WORKSPACE/OVERLOAD/Tools/ci/annotate.py" /tmp/kit.log kit
           tail -40 /tmp/kit.log
           exit $RC
+  app:
+    name: App build + tests
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+      - name: xcodebuild
+        run: |
+          cd OVERLOAD
+          DEST='platform=iOS Simulator,name=iPhone 16,OS=latest'
+          RC=0
+          xcodebuild -list -project Overload.xcodeproj > /tmp/app.log 2>&1 || RC=$?
+          if [ $RC -eq 0 ]; then
+            xcodebuild build-for-testing -project Overload.xcodeproj -scheme Overload -destination "$DEST" \
+              -derivedDataPath /tmp/dd CODE_SIGNING_ALLOWED=NO COMPILER_INDEX_STORE_ENABLE=NO >> /tmp/app.log 2>&1 || RC=$?
+          fi
+          if [ $RC -eq 0 ]; then
+            xcodebuild test-without-building -project Overload.xcodeproj -scheme Overload -destination "$DEST" \
+              -derivedDataPath /tmp/dd CODE_SIGNING_ALLOWED=NO >> /tmp/app.log 2>&1 || RC=$?
+          fi
+          python3 Tools/ci/annotate.py /tmp/app.log app
+          tail -60 /tmp/app.log
+          exit $RC

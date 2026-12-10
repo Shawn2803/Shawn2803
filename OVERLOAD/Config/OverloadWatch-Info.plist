@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>WKApplication</key>
+	<true/>
+	<key>NSHealthShareUsageDescription</key>
+	<string>OVERLOAD muestra tu frecuencia cardíaca durante el entrenamiento.</string>
+	<key>NSHealthUpdateUsageDescription</key>
+	<string>OVERLOAD necesita una sesión de entrenamiento para medir tu frecuencia cardíaca.</string>
+</dict>
+</plist>

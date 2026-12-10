@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 160" width="720" height="160">
+  <g fill="#C6FF3D">
+    <rect x="20" y="86" width="22" height="50" rx="5"/>
+    <rect x="50" y="60" width="22" height="76" rx="5"/>
+    <rect x="80" y="30" width="22" height="106" rx="5"/>
+  </g>
+  <text x="132" y="118" font-family="-apple-system, 'SF Pro Display', 'Helvetica Neue', Arial, sans-serif" font-weight="900" font-size="88" letter-spacing="10" fill="#F5F5F3">OVERLOAD</text>
+</svg>
