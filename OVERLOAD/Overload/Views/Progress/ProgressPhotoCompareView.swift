@@ -97,11 +97,11 @@ struct ProgressPhotoCompareView: View {
                 ProgressPhotoComparePane(photo: after)
             }
         } else {
-            overlay(before: before, after: after)
+            overlayPane(before: before, after: after)
         }
     }
 
-    private func overlay(before: ProgressPhotoRef, after: ProgressPhotoRef) -> some View {
+    private func overlayPane(before: ProgressPhotoRef, after: ProgressPhotoRef) -> some View {
         VStack(spacing: OL.Space.m) {
             Color.clear
                 .aspectRatio(0.75, contentMode: .fit)

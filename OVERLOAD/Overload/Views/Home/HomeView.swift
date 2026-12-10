@@ -44,6 +44,7 @@ struct HomeView: View {
         .onAppear(perform: refresh)
         .onChange(of: workout.lastSummary) { _, _ in refresh() }
         .onChange(of: workout.isActive) { _, _ in refresh() }
+        .onChange(of: settings.hasCompletedOnboarding) { _, _ in refresh() }
         .onChange(of: selectedTab) { _, newValue in
             if newValue == .home { refresh() }
         }

@@ -185,11 +185,14 @@ enum DemoDataSeeder {
             for setIndex in 0..<max(1, item.targetSets) {
                 setCounter += 1
                 let fatigueDrop: Int = setIndex >= 2 ? 1 : 0
-                let noise: Int = (setIndex > 0 && random.chance(0.3)) ? 1 : 0
+                let noiseRoll: Bool = random.chance(0.3)
+                let noise: Int = (setIndex > 0 && noiseRoll) ? 1 : 0
                 let reps: Int = max(item.repMin, baseReps - fatigueDrop - noise)
                 let set = WorkoutSet(order: setIndex, type: .working, weight: state.weight, reps: reps)
                 let isLast: Bool = setIndex == item.targetSets - 1
-                let rirBase: Double = isLast ? 1 : item.targetRIR + (random.chance(0.35) ? 1 : 0)
+                let rirRoll: Bool = random.chance(0.35)
+                let rirExtra: Double = rirRoll ? 1 : 0
+                let rirBase: Double = isLast ? 1 : item.targetRIR + rirExtra
                 set.rir = min(3, max(1, rirBase))
                 set.isCompleted = true
                 set.completedAt = start.addingTimeInterval(secondsPerSet * Double(setCounter))
