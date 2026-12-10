@@ -155,7 +155,7 @@ struct BodyTrackingView: View {
             BodyChartCard(title: String(localized: "Peso") + " (\(settings.unit.symbol))", points: weights)
         }
         if fats.count >= 2 {
-            BodyChartCard(title: String(localized: "Grasa corporal (%)"), points: fats)
+            BodyChartCard(title: String(localized: "Grasa corporal") + " (%)", points: fats)
         }
     }
 
