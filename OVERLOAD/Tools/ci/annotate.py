@@ -14,6 +14,8 @@ with open(log_path, errors="replace") as handle:
 errors, seen = [], set()
 pattern = re.compile(r"(error:|: fatal error|XCTAssert\w* failed|Test Case .* failed|\*\* .* FAILED \*\*|Testing failed|ld: |Undefined symbol|error build:)")
 for line in lines:
+    if "CoreData: " in line:  # ruido de ejecución del simulador, no errores de compilación ni de pruebas
+        continue
     if pattern.search(line):
         short = re.sub(r"^.*/OVERLOAD/", "", line.strip())
         if short not in seen:

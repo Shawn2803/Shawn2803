@@ -153,6 +153,11 @@ enum OverloadSchema {
 
     static func makeContainer(inMemory: Bool = false) throws -> ModelContainer {
         let schema = Schema(models)
+        if !inMemory {
+            // En el primer arranque la carpeta aún no existe; crearla evita el reintento de Core Data.
+            let support = URL.applicationSupportDirectory
+            try? FileManager.default.createDirectory(at: support, withIntermediateDirectories: true)
+        }
         let configuration = ModelConfiguration(schema: schema, isStoredInMemoryOnly: inMemory)
         return try ModelContainer(for: schema, configurations: [configuration])
     }
