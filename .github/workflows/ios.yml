@@ -28,7 +28,10 @@ jobs:
       - name: xcodebuild
         run: |
           cd OVERLOAD
-          DEST='platform=iOS Simulator,name=iPhone 16,OS=latest'
+          # La imagen del runner cambia de simuladores entre ejecuciones: se elige el primer iPhone disponible.
+          UDID=$(xcrun simctl list devices available | grep -E '^ +iPhone' | head -1 | grep -oE '[0-9A-F-]{36}')
+          echo "::notice title=simulator::$(xcrun simctl list devices available | grep -E '^ +iPhone' | head -1)"
+          DEST="platform=iOS Simulator,id=$UDID"
           RC=0
           xcodebuild -list -project Overload.xcodeproj > /tmp/app.log 2>&1 || RC=$?
           if [ $RC -eq 0 ]; then
