@@ -16,7 +16,7 @@
 | **Traducción al inglés revisada** | Ver estado en el README |
 | **Compras dentro de la app** (si quieres Pro) | No implementadas. Requiere StoreKit 2 y productos en App Store Connect |
 | **Comunidad real** | El feed es local. Para amigos y grupos hace falta servidor (`BACKEND.md`). Mientras tanto, no describirla como red social en la ficha |
-| **Privacy manifest** (`PrivacyInfo.xcprivacy`) | La app usa `UserDefaults`, API con motivo declarable (`CA92.1`). Añadir el manifiesto antes de enviar |
+| **Privacy manifest** en widgets y reloj | La app ya incluye `PrivacyInfo.xcprivacy`; replicarlo en las extensiones antes de enviar |
 
 ## 3. App Store Connect
 
