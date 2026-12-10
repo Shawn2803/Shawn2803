@@ -1,16 +1,22 @@
 name: iOS
 on:
   push:
-    branches: ["claude/**"]
+    branches: ["claude/**", "main"]
   workflow_dispatch:
+concurrency:
+  group: ios-${{ github.ref }}
+  cancel-in-progress: true
 jobs:
-  probe:
+  kit:
+    name: OverloadKit tests
     runs-on: macos-15
     steps:
       - uses: actions/checkout@v4
-      - name: Toolchain
+      - name: swift test
         run: |
-          V=$(xcodebuild -version | tr '\n' ' ')
-          S=$(ls /Applications | grep -i xcode | tr '\n' ' ')
-          R=$(xcrun simctl list devices available | grep -E 'iPhone|Watch' | head -20 | tr '\n' '|')
-          echo "::notice title=toolchain::$V -- $S -- $R"
+          cd OVERLOAD/Packages/OverloadKit
+          RC=0
+          swift test > /tmp/kit.log 2>&1 || RC=$?
+          python3 "$GITHUB_WORKSPACE/OVERLOAD/Tools/ci/annotate.py" /tmp/kit.log kit
+          tail -40 /tmp/kit.log
+          exit $RC

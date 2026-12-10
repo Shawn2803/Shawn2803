@@ -1,0 +1,37 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>OVERLOAD muscle map preview</title>
+<style>
+  html,body{margin:0;background:#0A0A0B;}
+  #stage{display:flex;gap:24px;padding:32px 40px;width:max-content;font-family:-apple-system,"SF Pro Text",Helvetica,Arial,sans-serif;}
+  .col{display:flex;flex-direction:column;align-items:center;gap:12px;}
+  .col span{color:#6E6E76;font-size:11px;letter-spacing:.18em;text-transform:uppercase;}
+</style></head>
+<body><div id="stage"></div>
+<script src="catmull.js"></script>
+<script>
+// window.GEOMETRY is injected by render.js (or loaded via fetch when served over http).
+const ACCENT = '#C6FF3D', SIL = '#1C1C1F', IDLE = '#2A2A2E';
+// Demo heat-map intensities (0…1) per muscle group.
+const DEMO = { chest:1, frontDelts:.7, sideDelts:.4, biceps:.55, forearms:.2, abs:.35, quads:.85, adductors:.25,
+  calves:.45, traps:.6, rearDelts:.5, lats:1, lowerBack:.4, triceps:.8, glutes:.7, hamstrings:.55 };
+function draw(geo, scale){
+  const stage = document.getElementById('stage'); stage.innerHTML = '';
+  for (const side of ['front','back']) {
+    const W = geo.canvas.width, H = geo.canvas.height;
+    let svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${W*scale}" height="${H*scale}" viewBox="0 0 ${W} ${H}">`;
+    const emit = (s, fill, op) => {
+      svg += `<path d="${MuscleMap.pathData(s.points,false,W)}" fill="${fill}" fill-opacity="${op}"/>`;
+      if (s.mirrored) svg += `<path d="${MuscleMap.pathData(s.points,true,W)}" fill="${fill}" fill-opacity="${op}"/>`;
+    };
+    for (const s of geo.silhouette) emit(s, SIL, 1);
+    for (const s of geo[side]) { emit(s, IDLE, 1); emit(s, ACCENT, 0.12 + 0.88*(DEMO[s.muscle] ?? 0)); }
+    svg += '</svg>';
+    const col = document.createElement('div'); col.className = 'col';
+    col.innerHTML = svg + `<span>${side}</span>`; stage.appendChild(col);
+  }
+}
+(async () => {
+  const geo = window.GEOMETRY || await (await fetch('geometry.json')).json();
+  draw(geo, window.SCALE || 1.6); document.body.dataset.ready = '1';
+})();
+</script></body></html>
