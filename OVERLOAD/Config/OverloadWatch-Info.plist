@@ -4,6 +4,10 @@
 <dict>
 	<key>WKApplication</key>
 	<true/>
+	<key>WKBackgroundModes</key>
+	<array>
+		<string>workout-processing</string>
+	</array>
 	<key>NSHealthShareUsageDescription</key>
 	<string>OVERLOAD muestra tu frecuencia cardíaca durante el entrenamiento.</string>
 	<key>NSHealthUpdateUsageDescription</key>

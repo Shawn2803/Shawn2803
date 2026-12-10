@@ -31,6 +31,9 @@ enum ShareCardFormat: String, CaseIterable, Identifiable {
 
     var id: String { rawValue }
 
+    /// Escala de renderizado: 360 pt × 3 = 1080 px.
+    static let renderScale: CGFloat = 3
+
     /// Tamaño de diseño en puntos.
     var designSize: CGSize {
         switch self {
@@ -40,7 +43,7 @@ enum ShareCardFormat: String, CaseIterable, Identifiable {
     }
 
     var pixelSize: CGSize {
-        CGSize(width: designSize.width * ShareCardRenderer.scale, height: designSize.height * ShareCardRenderer.scale)
+        CGSize(width: designSize.width * ShareCardFormat.renderScale, height: designSize.height * ShareCardFormat.renderScale)
     }
 
     var name: String {
@@ -120,6 +123,8 @@ struct ShareCardLine: Identifiable {
     let id: String
     let value: String
     let label: String
+    /// La etiqueta va delante del valor ("DAY 24/60").
+    var labelFirst: Bool = false
 }
 
 /// Contenido ya resuelto en textos fijos de marca (en mayúsculas, estilo inglés).
@@ -278,7 +283,7 @@ struct ShareCardData {
                                     style: ShareCardStyle) -> ShareCardData {
         let done: Int = days.filter { $0.status == .completed || $0.status == .partial }.count
         var lines: [ShareCardLine] = []
-        lines.append(ShareCardLine(id: "day", value: "\(current)/\(target)", label: "DAY"))
+        lines.append(ShareCardLine(id: "day", value: "\(current)/\(target)", label: "DAY", labelFirst: true))
         if style.showSets {
             lines.append(ShareCardLine(id: "workouts", value: "\(done)", label: done == 1 ? "WORKOUT" : "WORKOUTS"))
         }
@@ -297,12 +302,10 @@ struct ShareCardData {
 /// Renderiza la tarjeta a PNG (1080 px de ancho).
 @MainActor
 enum ShareCardRenderer {
-    static let scale: CGFloat = 3
-
     static func image(content: ShareCardContent, style: ShareCardStyle, format: ShareCardFormat) -> UIImage? {
         let view = ShareCardView(content: content, style: style, format: format)
         let renderer = ImageRenderer(content: view)
-        renderer.scale = scale
+        renderer.scale = ShareCardFormat.renderScale
         renderer.isOpaque = false
         renderer.proposedSize = ProposedViewSize(format.designSize)
         return renderer.uiImage

@@ -309,3 +309,21 @@ enum ProgressWeeks {
         return result
     }
 }
+
+/// Llamadas a los servicios de plataforma desde las pantallas de progreso.
+/// Se ejecutan en el actor principal para no depender del aislamiento del llamador.
+enum ProgressPlatform {
+    static func refreshWidgets(context: ModelContext) {
+        Task { @MainActor in
+            await ServiceHub.shared.refreshWidgets(context: context)
+        }
+    }
+
+    static func saveBodyMass(kg: Double, date: Date) {
+        Task { @MainActor in
+            let health = await ServiceHub.shared.health
+            guard await health.isAvailable else { return }
+            await health.saveBodyMass(kg: kg, date: date)
+        }
+    }
+}

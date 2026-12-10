@@ -4,7 +4,7 @@ import Foundation
 
 /// Atributos de la Live Activity (Dynamic Island y pantalla de bloqueo), compartidos por la app y la extensión.
 public struct WorkoutActivityAttributes: ActivityAttributes {
-    public struct ContentState: Codable, Hashable {
+    public struct ContentState: Codable, Hashable, Sendable {
         public var exerciseName: String
         public var setIndex: Int
         public var setCount: Int
