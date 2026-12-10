@@ -102,6 +102,7 @@ struct SessionDetailView: View {
         }
     }
 
+    @MainActor
     @ViewBuilder
     private var shareSheet: some View {
         if let session {

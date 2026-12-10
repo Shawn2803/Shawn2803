@@ -224,8 +224,8 @@ struct BodyTrackingView: View {
 
     @MainActor
     private func performImport() async -> String {
-        let health = await ServiceHub.shared.health
-        guard await health.isAvailable else {
+        let health: HealthKitService = ServiceHub.shared.health
+        guard health.isAvailable else {
             return String(localized: "Apple Salud no está disponible en este dispositivo.")
         }
         let granted: Bool = await health.requestAuthorization()

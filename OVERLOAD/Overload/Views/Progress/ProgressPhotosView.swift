@@ -53,11 +53,17 @@ enum ProgressPhotoImage {
 struct ProgressStoredImage: View {
     let filename: String
     /// Lado máximo en píxeles; `nil` = tamaño completo.
-    var maxDimension: CGFloat?
-    var contentMode: ContentMode = .fill
+    let maxDimension: CGFloat?
+    let contentMode: ContentMode
 
     @State private var image: UIImage?
     @State private var didLoad: Bool = false
+
+    init(filename: String, maxDimension: CGFloat?, contentMode: ContentMode) {
+        self.filename = filename
+        self.maxDimension = maxDimension
+        self.contentMode = contentMode
+    }
 
     var body: some View {
         ZStack {

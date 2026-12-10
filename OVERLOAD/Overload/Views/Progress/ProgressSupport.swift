@@ -315,14 +315,14 @@ enum ProgressWeeks {
 enum ProgressPlatform {
     static func refreshWidgets(context: ModelContext) {
         Task { @MainActor in
-            await ServiceHub.shared.refreshWidgets(context: context)
+            ServiceHub.shared.refreshWidgets(context: context)
         }
     }
 
     static func saveBodyMass(kg: Double, date: Date) {
         Task { @MainActor in
-            let health = await ServiceHub.shared.health
-            guard await health.isAvailable else { return }
+            let health: HealthKitService = ServiceHub.shared.health
+            guard health.isAvailable else { return }
             await health.saveBodyMass(kg: kg, date: date)
         }
     }

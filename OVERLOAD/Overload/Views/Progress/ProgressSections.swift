@@ -73,6 +73,11 @@ struct ProgressExerciseCard: View {
     @State private var selectedID: String?
     @State private var metricIndex: Int = 0
 
+    init(snapshot: TrainingSnapshot, range: ProgressRange) {
+        self.snapshot = snapshot
+        self.range = range
+    }
+
     var body: some View {
         let ids: [String] = snapshot.trainedExerciseIDs
         let current: String? = currentID(in: ids)

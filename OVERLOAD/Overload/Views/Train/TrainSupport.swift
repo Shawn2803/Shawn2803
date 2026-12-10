@@ -101,6 +101,7 @@ enum TrainFormat {
         return String(localized: "\(list) reps")
     }
 
+    @MainActor
     static func hideKeyboard() {
         UIApplication.shared.sendAction(#selector(UIResponder.resignFirstResponder), to: nil, from: nil, for: nil)
     }
